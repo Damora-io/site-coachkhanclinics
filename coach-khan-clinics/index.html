@@ -1,0 +1,17 @@
+<!doctype html>
+<!-- The Commons checkout's cancel path for Coach Khan options is /coach-khan-clinics#register (winter) and
+     #register-holiday (holiday), built from the caller's origin. This sends the parent back to the drawer on the home
+     page with every field they typed still there (sessionStorage). -->
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Back to registration | Coach Khan Clinics</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<script>location.replace('/?resume=1' + (location.hash === '#register-holiday' ? '#holidays' : '#register'));</script>
+</head>
+<body style="background:#070605;color:#f4ecdb;font:16px system-ui,sans-serif;padding:40px">
+<p>Taking you back to registration. <a href="/#register" style="color:#d4b54a">Continue</a></p>
+</body>
+</html>
